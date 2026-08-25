@@ -1,0 +1,25 @@
+{
+  "model_version": 1,
+  "tables": {
+    "business_overview": {
+      "grain": "one row per run"
+    },
+    "monthly_trend": {
+      "grain": "one row per run and month_start"
+    },
+    "period_comparison": {
+      "grain": "one row per run and metric"
+    },
+    "dimension_breakdowns": {
+      "grain": "one row per run, dimension and dimension_value"
+    },
+    "claims": {
+      "grain": "one row per Claim–Evidence relationship"
+    }
+  },
+  "relationships": [],
+  "notes": [
+    "M3 v1 is an aggregate handoff package, not a star-schema warehouse.",
+    "Use run_id to prevent accidental mixing when appending multiple packages."
+  ]
+}

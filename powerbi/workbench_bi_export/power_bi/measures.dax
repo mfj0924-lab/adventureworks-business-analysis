@@ -1,0 +1,7 @@
+// 导入 business_overview.csv，并把表命名为 business_overview
+// 然后创建以下度量值
+总收入 = MAX(business_overview[revenue])
+总毛利 = MAX(business_overview[gross_profit])
+毛利率 = MAX(business_overview[gross_margin])
+订单行数 = MAX(business_overview[orders])
+退货率 = MAX(business_overview[return_rate])

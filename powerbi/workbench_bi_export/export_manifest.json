@@ -1,0 +1,147 @@
+{
+  "package_version": "1",
+  "generated_at": "2026-08-17T08:22:46.118740+00:00",
+  "run_id": "0d648926-fd57-4351-8294-136da31f3079",
+  "project_name": "AdventureWorks双渠道经营与盈利分析",
+  "business_question": "网络直销与经销商渠道的销售规模是否转化为健康的估算毛利，哪些渠道、品类和区域组合最值得优先调查？",
+  "assurance_mode": "standard",
+  "formal_export_allowed_by_mode": true,
+  "formal_export_requires_current_approval": true,
+  "input_contract": {
+    "contract_version": "1",
+    "analysis_ready": true,
+    "grain": "一行代表一张销售订单，双渠道订单号已增加渠道前缀",
+    "key_columns": [
+      "order_id"
+    ],
+    "time_column": "order_date",
+    "timezone": "UTC",
+    "monetary_unit": "USD",
+    "prepared_at": "2026-08-17",
+    "preparation_tool": "SQL Server 2022 portfolio views + Python 3.12 export script",
+    "preparation_version": "adventureworks-portfolio-v1",
+    "known_limitations": [
+      "Microsoft虚构样例数据，不代表真实企业经营结果",
+      "cost来自样例TotalProductCost，毛利为估算口径，不是经审计毛利或净利润",
+      "源库没有退货事实，returned固定为false，不能分析退货率",
+      "2010与2014为不完整年度，Reseller的2013仅覆盖到11月",
+      "category为订单内收入最高的主品类，只用于订单级工作台分组"
+    ]
+  },
+  "interpretation_constraint": "确定性信号只描述已经观测到的汇总结果和相关关系，不构成因果结论。",
+  "unavailable_optional_features": [
+    "dimension_breakdown:missing_customer_type"
+  ],
+  "source_artifacts": [
+    {
+      "artifact_id": "66e840ee-6fde-4f82-939a-0f5a0a14ba4d",
+      "kind": "analysis_result",
+      "stage": "analysis",
+      "version": 1,
+      "sha256": "10ad342118f9b339e803f669a6c6b6a53418e090140a36b2ed83d57b6c8610e0",
+      "completion_source": "computed"
+    },
+    {
+      "artifact_id": "0918be9c-7c31-4434-aa68-eae7e87a687b",
+      "kind": "query",
+      "stage": "analysis",
+      "version": 1,
+      "sha256": "5811f33875a5fabb8db346ae5708ac7516fb1be3f6e2b5d22faf38fbd29840f6",
+      "completion_source": "computed"
+    },
+    {
+      "artifact_id": "a2718045-2ba0-4398-9e35-6e93e511d62c",
+      "kind": "audit_findings",
+      "stage": "audit",
+      "version": 1,
+      "sha256": "92f5f960b5b07145de206ded81cd88a741fc2cbb2983f069fdc9ac3a68aff310",
+      "completion_source": "computed"
+    },
+    {
+      "artifact_id": "5459f986-95ee-4b9f-9085-25708915fa7c",
+      "kind": "quality_report",
+      "stage": "quality",
+      "version": 1,
+      "sha256": "25177ab3c4d83ad4bf1be6feb4079da48a2f098c7a0286638ae926ce135686e2",
+      "completion_source": "computed"
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "c6bab9e2aed34e492223fe9f9ef0b4dbfc63853feebde64f7a897779a10f2b5e",
+      "bytes": 934
+    },
+    {
+      "path": "analysis_queries.sql",
+      "sha256": "5634f4a33bf5cdbd0c35464c718c50c5d155eb61415d1de5700030f937443e67",
+      "bytes": 3319
+    },
+    {
+      "path": "business_overview.csv",
+      "sha256": "97c05a5527c8a31a657d89cda9021986a2916d9f75b04dbfd3bb836a17466555",
+      "bytes": 167
+    },
+    {
+      "path": "claims.csv",
+      "sha256": "de7669ea0bb783bc06b8c4ddd97869bda04c0102b85f1f9930437ccabaeb1556",
+      "bytes": 3682
+    },
+    {
+      "path": "dimension_breakdowns.csv",
+      "sha256": "2d012dec1501a5dcdcce3bb974cf4d9508cb4a3008bf78b7a4986426cc95cbec",
+      "bytes": 1655
+    },
+    {
+      "path": "metric_dictionary.csv",
+      "sha256": "c535ac0d51f5b68a32f2a3ea4d979ded8657b6f90f13dceea6d62d7ae7592389",
+      "bytes": 864
+    },
+    {
+      "path": "metric_dictionary.md",
+      "sha256": "b349f7584af151d2aeadfddf436a501d0e2a8e666ffe2b640e3103fa9877115c",
+      "bytes": 1098
+    },
+    {
+      "path": "monthly_trend.csv",
+      "sha256": "d8e8ffa8e8e2abcdd86fee9ff617417a1d06ce7a432b2546e828d12ecad0e7a0",
+      "bytes": 3498
+    },
+    {
+      "path": "period_comparison.csv",
+      "sha256": "cdbda837bfa2622cf4414ad8d619181d50214e9c6210e9686fee359abb87f994",
+      "bytes": 653
+    },
+    {
+      "path": "power_bi/README.md",
+      "sha256": "403b65b8e8e18a7d396321cc1549f7e85dadafc456b5335b67e7db70b4a8f1bf",
+      "bytes": 819
+    },
+    {
+      "path": "power_bi/dashboard_spec.md",
+      "sha256": "00b1e09874dcaf61542e5c8c7baae6cddb0a790ecd66177ba373556551abce9b",
+      "bytes": 932
+    },
+    {
+      "path": "power_bi/measures.dax",
+      "sha256": "b2396d15edb860a88b5a88dcdac5dd78989fc0a0d1939dc547a8015bde3e612b",
+      "bytes": 338
+    },
+    {
+      "path": "power_bi/model_spec.json",
+      "sha256": "068041dde810bd21031279dc729fe133804dfc60544f434ab93686eeba82e957",
+      "bytes": 646
+    },
+    {
+      "path": "power_bi/theme.json",
+      "sha256": "37ebc4300b0c86f9ffad54f85d7bdde5efa69d6bebeeca5761d9361d44f1179d",
+      "bytes": 215
+    }
+  ],
+  "notes": [
+    "原始数据不包含在此数据包中。",
+    "导出过程不重新计算指标，只转换已经验证读取的分析产物。",
+    "CSV 文本单元格启用了电子表格公式注入保护。",
+    "金额保留两位小数，比率保留八位小数，数量保持整数。"
+  ]
+}

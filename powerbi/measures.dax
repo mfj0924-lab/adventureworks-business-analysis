@@ -1,0 +1,46 @@
+-- 表名按导入后的 FactSales 与 DimDate 编写。
+
+销售收入 =
+SUM ( FactSales[revenue] )
+
+产品成本 =
+SUM ( FactSales[cost] )
+
+估算毛利 =
+[销售收入] - [产品成本]
+
+估算毛利率 =
+DIVIDE ( [估算毛利], [销售收入] )
+
+订单数 =
+DISTINCTCOUNT ( FactSales[order_id] )
+
+销售件数 =
+SUM ( FactSales[quantity] )
+
+折扣金额 =
+SUM ( FactSales[discount_amount] )
+
+收入占比 =
+DIVIDE (
+    [销售收入],
+    CALCULATE ( [销售收入], REMOVEFILTERS ( FactSales[channel] ) )
+)
+
+估算毛利贡献占比 =
+DIVIDE (
+    [估算毛利],
+    CALCULATE ( [估算毛利], REMOVEFILTERS ( FactSales[channel] ) )
+)
+
+上月收入 =
+CALCULATE ( [销售收入], DATEADD ( DimDate[full_date], -1, MONTH ) )
+
+收入环比 =
+DIVIDE ( [销售收入] - [上月收入], [上月收入] )
+
+上月估算毛利 =
+CALCULATE ( [估算毛利], DATEADD ( DimDate[full_date], -1, MONTH ) )
+
+估算毛利环比 =
+DIVIDE ( [估算毛利] - [上月估算毛利], [上月估算毛利] )

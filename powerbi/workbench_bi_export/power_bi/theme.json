@@ -1,0 +1,13 @@
+{
+  "name": "Analytics Workbench",
+  "dataColors": [
+    "#174ea6",
+    "#17633a",
+    "#7a4d00",
+    "#9b2922",
+    "#59636f"
+  ],
+  "background": "#fbfcfa",
+  "foreground": "#17202b",
+  "tableAccent": "#174ea6"
+}
