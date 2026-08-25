@@ -34,6 +34,7 @@ src/            导出和核验脚本
 docs/           口径、数据字典和项目说明
 powerbi/        最终PBIX、PBIT模板、DAX、建模说明和脱敏后的派生结果
 reports/        最终中文报告与面试讲解
+evidence/       SQL质量检查、导出清单与核心分析结果
 ```
 
 ## 已验证环境
@@ -60,3 +61,20 @@ python .\src\export_analysis_data.py
 
 - `powerbi/AdventureWorks_经营分析.pbix`：包含本次分析页面的完整成品。
 - `powerbi/AdventureWorks_经营分析模板.pbit`：体积更小、便于重新连接数据源的模板。
+
+## 可核验成果
+
+- [`evidence/quality_checks.txt`](evidence/quality_checks.txt)：121,253 行事实数据的重复、空值、孤儿键及源表/统一视图总额检查。
+- [`evidence/export_manifest.json`](evidence/export_manifest.json)：导出文件的字段、行数、大小和 SHA-256 清单。
+- [`evidence/core_analysis_results.txt`](evidence/core_analysis_results.txt)：渠道、月份、品类、折扣、负毛利 SKU 和区域的独立 SQL 结果。
+- [`reports/workbench_standard_report.html`](reports/workbench_standard_report.html)：工作台 Standard 模式报告。
+
+Power BI 使用与成果截图：
+
+| 质量与模型 | 三页业务看板 |
+|---|---|
+| [Power Query 质量检查](evidence/powerbi/01_power_query_quality.png) | [经营总览](evidence/powerbi/03_business_overview.png) |
+| [星型模型](evidence/powerbi/02_star_schema_model.png) | [盈利诊断](evidence/powerbi/04_profitability_diagnosis.png) · [区域分析](evidence/powerbi/05_territory_analysis.png) |
+
+上述证据用于说明数据质量与数字来源；Power BI 页面仍需结合项目中的“估算毛利”、
+不完整期间和非因果边界阅读。

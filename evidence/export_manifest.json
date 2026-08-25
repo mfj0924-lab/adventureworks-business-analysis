@@ -1,0 +1,186 @@
+{
+  "generated_at": "2026-08-17T08:25:40.412760+00:00",
+  "source_database": "AdventureWorksDW2022",
+  "source_note": "Microsoft fictitious sample database",
+  "files": [
+    {
+      "name": "workbench_orders.csv",
+      "rows": 31455,
+      "columns": [
+        "order_id",
+        "order_date",
+        "channel",
+        "category",
+        "region_group",
+        "country",
+        "region",
+        "quantity",
+        "revenue",
+        "cost",
+        "returned",
+        "discount_amount",
+        "category_assignment_method"
+      ],
+      "bytes": 4470833,
+      "sha256": "30d2fb6ad4ec86d033b232016125d40f82292b40db67994160719fd5c8abed46"
+    },
+    {
+      "name": "monthly_performance.csv",
+      "rows": 71,
+      "columns": [
+        "month_start",
+        "channel",
+        "orders",
+        "units",
+        "revenue",
+        "cost",
+        "estimated_gross_profit",
+        "estimated_gross_margin",
+        "discount_amount"
+      ],
+      "bytes": 5495,
+      "sha256": "619ed782910d517dd9bc7141fad96f4b09ebf902b9dc2ccc774090e679e1fcd4"
+    },
+    {
+      "name": "product_profitability.csv",
+      "rows": 940,
+      "columns": [
+        "calendar_year",
+        "channel",
+        "category",
+        "subcategory",
+        "ProductKey",
+        "product_name",
+        "orders",
+        "units",
+        "revenue",
+        "cost",
+        "estimated_gross_profit",
+        "estimated_gross_margin",
+        "discount_amount"
+      ],
+      "bytes": 103571,
+      "sha256": "60467d3091813a38053f32a65664cf22cedec17face4da04ec7f5f064f7d1ec5"
+    },
+    {
+      "name": "territory_performance.csv",
+      "rows": 20,
+      "columns": [
+        "channel",
+        "territory_group",
+        "country",
+        "region",
+        "orders",
+        "units",
+        "revenue",
+        "cost",
+        "estimated_gross_profit",
+        "estimated_gross_margin"
+      ],
+      "bytes": 1964,
+      "sha256": "a03b997880dffe8f09c440ba19d8985a7d476889ee28d7cf90884f1fb8b5d81c"
+    },
+    {
+      "name": "reseller_discount_band.csv",
+      "rows": 4,
+      "columns": [
+        "discount_band",
+        "sales_lines",
+        "orders",
+        "units",
+        "revenue",
+        "cost",
+        "estimated_gross_profit",
+        "estimated_gross_margin",
+        "discount_amount"
+      ],
+      "bytes": 406,
+      "sha256": "07e83d850d20f861321f29c783044369d98a945606048faf112fe1e620ed96ba"
+    },
+    {
+      "name": "fact_sales.csv",
+      "rows": 121253,
+      "columns": [
+        "sales_line_id",
+        "order_id",
+        "channel",
+        "SalesOrderNumber",
+        "SalesOrderLineNumber",
+        "OrderDateKey",
+        "order_date",
+        "ProductKey",
+        "CustomerKey",
+        "ResellerKey",
+        "SalesTerritoryKey",
+        "PromotionKey",
+        "quantity",
+        "unit_price",
+        "discount_rate",
+        "discount_amount",
+        "revenue",
+        "cost",
+        "estimated_gross_profit",
+        "tax_amount",
+        "freight_amount"
+      ],
+      "bytes": 19958237,
+      "sha256": "6cb786dca23454782c78cefa1d105a0363bf27861105b2705cf6bc782f929820"
+    },
+    {
+      "name": "dim_date.csv",
+      "rows": 3652,
+      "columns": [
+        "DateKey",
+        "full_date",
+        "calendar_year",
+        "calendar_quarter",
+        "month_number",
+        "month_name"
+      ],
+      "bytes": 136665,
+      "sha256": "3e0e758115ffb8777ce0b35dc7485dc40e5a275ad9f76517a5cc5dc916601638"
+    },
+    {
+      "name": "dim_product.csv",
+      "rows": 606,
+      "columns": [
+        "ProductKey",
+        "ProductAlternateKey",
+        "product_name",
+        "subcategory",
+        "category",
+        "Color",
+        "ModelName"
+      ],
+      "bytes": 44841,
+      "sha256": "1389dc0f18b7deeb7bdccafa5bf96cf3c39dd513600e1288d3ce170e12c05df5"
+    },
+    {
+      "name": "dim_territory.csv",
+      "rows": 11,
+      "columns": [
+        "SalesTerritoryKey",
+        "territory_group",
+        "country",
+        "region"
+      ],
+      "bytes": 422,
+      "sha256": "9d6dc9b6471517ab5016c64e6ba14ddf9ff90aafcbc8081cba5e8d24e3a42410"
+    },
+    {
+      "name": "dim_promotion.csv",
+      "rows": 16,
+      "columns": [
+        "PromotionKey",
+        "promotion_name",
+        "promotion_discount_pct",
+        "promotion_type",
+        "promotion_category",
+        "start_date",
+        "end_date"
+      ],
+      "bytes": 1448,
+      "sha256": "2e751983cdb81da84e7a47c7c8b4e94926c327b7ef7971dd76107f994f98e718"
+    }
+  ]
+}

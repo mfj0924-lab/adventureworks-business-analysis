@@ -10,6 +10,13 @@ __pycache__/
 data/raw/
 data/exports/
 evidence/
+!evidence/
+evidence/*
+!evidence/quality_checks.txt
+!evidence/export_manifest.json
+!evidence/core_analysis_results.txt
+!evidence/powerbi/
+!evidence/powerbi/*.png
 *.bak
 *.db
 *.db-shm
